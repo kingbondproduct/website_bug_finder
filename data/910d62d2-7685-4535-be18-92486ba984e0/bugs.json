@@ -1,0 +1,954 @@
+[
+  {
+    "id": "0d9bc7e9-79ba-4577-b64d-30dea5bc919f",
+    "url": "https://www.atherenergy.com/ather-battery-warranty",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/api/city-data",
+    "viewport": "desktop",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/api/city-data",
+      "statusCode": 403,
+      "resourceType": "xhr",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "b79eb936-2217-461d-ad37-a86ecba04a02",
+    "url": "https://www.atherenergy.com/ather-battery-warranty",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: X-Frame-Options may only be set via an HTTP header sent along with a document. It may not be set inside <meta>.",
+    "viewport": "desktop",
+    "evidence": {
+      "error": "X-Frame-Options may only be set via an HTTP header sent along with a document. It may not be set inside <meta>."
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "4274f5f0-1e16-485d-b14d-2fa35ba0e766",
+    "url": "https://www.atherenergy.com/ather-battery-warranty",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "fe5dc9ec-d801-497e-aae0-65111179e7fb",
+    "url": "https://www.atherenergy.com/ather-battery-warranty",
+    "category": "Copy Issue",
+    "severity": "Low",
+    "type": "spelling",
+    "message": "Possible spelling issue: \"aluminium\"",
+    "viewport": "desktop",
+    "evidence": {
+      "word": "aluminium"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "2e05db76-95ce-4c50-b09a-1affebf22ba4",
+    "url": "https://www.atherenergy.com/contact",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: X-Frame-Options may only be set via an HTTP header sent along with a document. It may not be set inside <meta>.",
+    "viewport": "both",
+    "evidence": {
+      "error": "X-Frame-Options may only be set via an HTTP header sent along with a document. It may not be set inside <meta>."
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "5a27df93-d861-43f1-8ec2-a9205e47aaf7",
+    "url": "https://www.atherenergy.com/contact",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/api/city-data",
+    "viewport": "mobile",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/api/city-data",
+      "statusCode": 403,
+      "resourceType": "xhr",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "99fb68c8-f0e0-4977-b8c2-e9b9a5936b88",
+    "url": "https://www.atherenergy.com/contact",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/api/header-footer-chatbot",
+    "viewport": "mobile",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/api/header-footer-chatbot",
+      "statusCode": 403,
+      "resourceType": "xhr",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "63303ba4-b540-476a-9454-893eb6b41085",
+    "url": "https://www.atherenergy.com/contact",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/_next/data/VkS3uNSBNwnZ1OO9ELjhu/en-US/cookie-notice.json?slug=cookie-notice",
+    "viewport": "mobile",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/_next/data/VkS3uNSBNwnZ1OO9ELjhu/en-US/cookie-notice.json?slug=cookie-notice",
+      "statusCode": 403,
+      "resourceType": "fetch",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "76d1c380-7ddb-426b-afe1-fecfbd48a8cd",
+    "url": "https://www.atherenergy.com/contact",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/_next/data/VkS3uNSBNwnZ1OO9ELjhu/en-US.json",
+    "viewport": "mobile",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/_next/data/VkS3uNSBNwnZ1OO9ELjhu/en-US.json",
+      "statusCode": 403,
+      "resourceType": "fetch",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "63715e15-b83f-4440-9fb8-1ae3c064be18",
+    "url": "https://www.atherenergy.com/contact",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "018f96fb-fbf2-4f05-bab7-b89386acb4ee",
+    "url": "https://www.atherenergy.com/contact",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: AxiosError: Request failed with status code 403\n    at e0 (https://www.atherenergy.com/_next/static/chunks/350w_jrreio7_.js:1:28273)\n    at XMLHttpRequest.O (https://www.atherenergy.com/_next/static/chunks/350w_jrreio7_.js:1:37511)\n    at t4.request (https://www.atherenergy.com/_next/static/chunks/3…",
+    "viewport": "both",
+    "evidence": {
+      "error": "AxiosError: Request failed with status code 403\n    at e0 (https://www.atherenergy.com/_next/static/chunks/350w_jrreio7_.js:1:28273)\n    at XMLHttpRequest.O (https://www.atherenergy.com/_next/static/chunks/350w_jrreio7_.js:1:37511)\n    at t4.request (https://www.atherenergy.com/_next/static/chunks/350w_jrreio7_.js:1:55040)\n    at async https://www.atherenergy.com/_next/static/chunks/1r-lxxti2fhis.js:75:53059 Failed to get city data from cms"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "35cd7cef-e88d-432b-8429-23f060f2868c",
+    "url": "https://www.atherenergy.com/",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/api/header-footer-chatbot",
+    "viewport": "desktop",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/api/header-footer-chatbot",
+      "statusCode": 403,
+      "resourceType": "xhr",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "38acc73a-1f86-4c5b-b64b-8c15db8c805c",
+    "url": "https://www.atherenergy.com/",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/api/city-data",
+    "viewport": "desktop",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/api/city-data",
+      "statusCode": 403,
+      "resourceType": "xhr",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "cfabdce1-bd21-485c-abc2-098172045956",
+    "url": "https://www.atherenergy.com/",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/_next/data/VkS3uNSBNwnZ1OO9ELjhu/en-US/cookie-notice.json?slug=cookie-notice",
+    "viewport": "desktop",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/_next/data/VkS3uNSBNwnZ1OO9ELjhu/en-US/cookie-notice.json?slug=cookie-notice",
+      "statusCode": 403,
+      "resourceType": "fetch",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "3f9aacd4-c7f3-4ccf-aa29-c172dc21794f",
+    "url": "https://www.atherenergy.com/",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/_next/data/VkS3uNSBNwnZ1OO9ELjhu/en-US.json",
+    "viewport": "desktop",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/_next/data/VkS3uNSBNwnZ1OO9ELjhu/en-US.json",
+      "statusCode": 403,
+      "resourceType": "fetch",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "53696369-329a-466b-bf90-05e9da3dd295",
+    "url": "https://www.atherenergy.com/",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: X-Frame-Options may only be set via an HTTP header sent along with a document. It may not be set inside <meta>.",
+    "viewport": "both",
+    "evidence": {
+      "error": "X-Frame-Options may only be set via an HTTP header sent along with a document. It may not be set inside <meta>."
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "f0efcb35-d5a4-4dfe-bbe9-0f67076f65e2",
+    "url": "https://www.atherenergy.com/",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "40604831-d4ce-47a8-bc8d-7ffea8877556",
+    "url": "https://www.atherenergy.com/",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "desktop",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "3583436b-3055-4d96-bc13-10c0ca4b818b",
+    "url": "https://www.atherenergy.com/",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: AxiosError: Request failed with status code 403\n    at e0 (https://www.atherenergy.com/_next/static/chunks/350w_jrreio7_.js:1:28273)\n    at XMLHttpRequest.O (https://www.atherenergy.com/_next/static/chunks/350w_jrreio7_.js:1:37511)\n    at t4.request (https://www.atherenergy.com/_next/static/chunks/3…",
+    "viewport": "desktop",
+    "evidence": {
+      "error": "AxiosError: Request failed with status code 403\n    at e0 (https://www.atherenergy.com/_next/static/chunks/350w_jrreio7_.js:1:28273)\n    at XMLHttpRequest.O (https://www.atherenergy.com/_next/static/chunks/350w_jrreio7_.js:1:37511)\n    at t4.request (https://www.atherenergy.com/_next/static/chunks/350w_jrreio7_.js:1:55040)\n    at async https://www.atherenergy.com/_next/static/chunks/1r-lxxti2fhis.js:75:53059 Failed to get city data from cms"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "82f45e48-ef06-4eb3-82e0-2eef4927b6f0",
+    "url": "https://www.atherenergy.com/",
+    "category": "Copy Issue",
+    "severity": "Low",
+    "type": "spelling",
+    "message": "Possible spelling issue: \"centre\"",
+    "viewport": "desktop",
+    "evidence": {
+      "word": "centre"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "dac99a5a-df0c-48dd-88ac-b02d399f3815",
+    "url": "https://www.atherenergy.com/flexipay",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "f1a4cdb4-4c5a-40fd-a5b9-ea2818350483",
+    "url": "https://www.atherenergy.com/blog",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "9bf2d78b-c553-4920-a58b-0909d88f4c54",
+    "url": "https://www.atherenergy.com/ather-battery-rental",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "52c79e84-3a2a-4bed-ba28-b00494e2413d",
+    "url": "https://www.atherenergy.com/ather-assured-buyback",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "d3d1bd8f-2bcb-449d-a508-a9f8b2b65717",
+    "url": "https://www.atherenergy.com/investor-relations",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "744a1ab9-55b1-4649-853e-117a36557724",
+    "url": "https://www.atherenergy.com/450/configurator",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2Fparty-popper-color.png&w=32&q=75",
+    "viewport": "both",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2Fparty-popper-color.png&w=32&q=75",
+      "statusCode": 403,
+      "resourceType": "image",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "2941fae0-5c25-45be-941f-e4175cfb9ba4",
+    "url": "https://www.atherenergy.com/450/configurator",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2F450s-mono-cosmic-black-d-color.webp&w=1080&q=75",
+    "viewport": "desktop",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2F450s-mono-cosmic-black-d-color.webp&w=1080&q=75",
+      "statusCode": 403,
+      "resourceType": "image",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "e0b54669-c120-4004-abca-1a884ec8e5f9",
+    "url": "https://www.atherenergy.com/450/configurator",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/api/city-data",
+    "viewport": "both",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/api/city-data",
+      "statusCode": 403,
+      "resourceType": "xhr",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "6c205754-c9db-418b-981b-130509c9a0f9",
+    "url": "https://www.atherenergy.com/450/configurator",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/_next/data/VkS3uNSBNwnZ1OO9ELjhu/en-US/cookie-notice.json?slug=cookie-notice",
+    "viewport": "both",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/_next/data/VkS3uNSBNwnZ1OO9ELjhu/en-US/cookie-notice.json?slug=cookie-notice",
+      "statusCode": 403,
+      "resourceType": "fetch",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "9a95b95a-68c8-44b8-bce6-f92219ec6f09",
+    "url": "https://www.atherenergy.com/450/configurator",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/api/header-footer-chatbot",
+    "viewport": "both",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/api/header-footer-chatbot",
+      "statusCode": 403,
+      "resourceType": "xhr",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "7f09a30f-2be2-4e59-a728-0c516ba6e11b",
+    "url": "https://www.atherenergy.com/450/configurator",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: X-Frame-Options may only be set via an HTTP header sent along with a document. It may not be set inside <meta>.",
+    "viewport": "both",
+    "evidence": {
+      "error": "X-Frame-Options may only be set via an HTTP header sent along with a document. It may not be set inside <meta>."
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "e9b65797-7762-40f3-8fd9-99c545d4fdcd",
+    "url": "https://www.atherenergy.com/450/configurator",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "cc07e301-e109-4c9e-87dd-e6f4c7764bfb",
+    "url": "https://www.atherenergy.com/450/configurator",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: AxiosError: Request failed with status code 403\n    at e0 (https://www.atherenergy.com/_next/static/chunks/350w_jrreio7_.js:1:28273)\n    at XMLHttpRequest.O (https://www.atherenergy.com/_next/static/chunks/350w_jrreio7_.js:1:37511)\n    at t4.request (https://www.atherenergy.com/_next/static/chunks/3…",
+    "viewport": "both",
+    "evidence": {
+      "error": "AxiosError: Request failed with status code 403\n    at e0 (https://www.atherenergy.com/_next/static/chunks/350w_jrreio7_.js:1:28273)\n    at XMLHttpRequest.O (https://www.atherenergy.com/_next/static/chunks/350w_jrreio7_.js:1:37511)\n    at t4.request (https://www.atherenergy.com/_next/static/chunks/350w_jrreio7_.js:1:55040)\n    at async i (https://www.atherenergy.com/_next/static/chunks/1r-lxxti2fhis.js:95:8467) Failed to get header data from cms"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "fb16f0ad-7cc8-411d-9532-0093613daf60",
+    "url": "https://www.atherenergy.com/450/configurator",
+    "category": "Visual Bug",
+    "severity": "Medium",
+    "type": "broken-image",
+    "message": "Broken image (HTTP 403): https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2Fparty-popper-color.png&w=32&q=75",
+    "viewport": "both",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2Fparty-popper-color.png&w=32&q=75",
+      "selector": "img:nth-of-type(14)",
+      "alt": "",
+      "naturalWidth": 0,
+      "statusCode": 403
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "9d0de231-9007-4ea6-ba19-57631c793b39",
+    "url": "https://www.atherenergy.com/450/configurator",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2F450s-mono-cosmic-black-d-color.webp&w=1920&q=75",
+    "viewport": "mobile",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2F450s-mono-cosmic-black-d-color.webp&w=1920&q=75",
+      "statusCode": 403,
+      "resourceType": "image",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "5d55d3f1-8558-4c1b-ac2e-15fbe859764b",
+    "url": "https://www.atherenergy.com/ather-ecw",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "dce55ba4-7154-441c-8aeb-57e8cb5a851c",
+    "url": "https://www.atherenergy.com/ather-ecw",
+    "category": "Copy Issue",
+    "severity": "Low",
+    "type": "spelling",
+    "message": "Possible spelling issue: \"dbbe\"",
+    "viewport": "desktop",
+    "evidence": {
+      "word": "dbbe"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "c1a5f38a-f458-4147-973a-ff54aef53c73",
+    "url": "https://www.atherenergy.com/ather-advantage",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "45107124-f946-4c09-b797-6b71839458ab",
+    "url": "https://www.atherenergy.com/ather-offers-1",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "f36711f1-d05d-4c6a-a827-8f7c040a6106",
+    "url": "https://www.atherenergy.com/locate-ather-dealer",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "c7f2cc3f-7254-490c-8700-8aa61219491f",
+    "url": "https://www.atherenergy.com/blog/how-to-calculate-electric-scooter-range",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "8283cc33-e141-420f-ae60-cef0caf70833",
+    "url": "https://www.atherenergy.com/electric-scooter-price-in-bengaluru",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "1b31b649-f584-4600-99f8-227603005f73",
+    "url": "https://www.atherenergy.com/compare-electric-scooter",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "a2425328-626f-4489-b203-2c72760e7a4f",
+    "url": "https://www.atherenergy.com/blog/author/atul-rajan",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "f9959078-2946-449c-88d2-42a677e9a0e5",
+    "url": "https://www.atherenergy.com/blog/author/atul-rajan",
+    "category": "Copy Issue",
+    "severity": "Low",
+    "type": "spelling",
+    "message": "Possible spelling issue: \"bcafb\"",
+    "viewport": "desktop",
+    "evidence": {
+      "word": "bcafb"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "56fe11b3-a230-4067-a9dd-36a048521859",
+    "url": "https://www.atherenergy.com/electric-scooter-all-models",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "2e11609c-fb90-4323-ba94-edf367d96faf",
+    "url": "https://www.atherenergy.com/faq",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "4852bb31-20ea-4850-a3ae-4c2730000d0b",
+    "url": "https://www.atherenergy.com/electric-scooter-emi-calculator",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "dfbd3255-7eef-43b4-b2a5-cea72ae30c88",
+    "url": "https://www.atherenergy.com/charging",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "89cd37fc-98bf-4515-b421-bd0de69def8d",
+    "url": "https://www.atherenergy.com/tco",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "3ffc3029-9e77-47a2-9d4f-080ca0025321",
+    "url": "https://www.atherenergy.com/tco",
+    "category": "Copy Issue",
+    "severity": "Low",
+    "type": "spelling",
+    "message": "Possible spelling issue: \"bfbab\"",
+    "viewport": "desktop",
+    "evidence": {
+      "word": "bfbab"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "71490410-c6c9-4759-8135-294e96dd3928",
+    "url": "https://www.atherenergy.com/atherstack",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "2a007d92-b5b1-4a41-a42b-914c5fc40d7e",
+    "url": "https://www.atherenergy.com/rizta",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2FDesk-10-year-battery-warranty.webp&w=1920&q=75",
+    "viewport": "desktop",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2FDesk-10-year-battery-warranty.webp&w=1920&q=75",
+      "statusCode": 403,
+      "resourceType": "image",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "27ffcc48-a2bd-4b94-8481-c32274204c00",
+    "url": "https://www.atherenergy.com/rizta",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2FStorage-Space-v1.webp&w=1920&q=75",
+    "viewport": "desktop",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2FStorage-Space-v1.webp&w=1920&q=75",
+      "statusCode": 403,
+      "resourceType": "image",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "2f6db5b9-e5ba-404f-9d78-d2fbd3460e7c",
+    "url": "https://www.atherenergy.com/rizta",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: X-Frame-Options may only be set via an HTTP header sent along with a document. It may not be set inside <meta>.",
+    "viewport": "both",
+    "evidence": {
+      "error": "X-Frame-Options may only be set via an HTTP header sent along with a document. It may not be set inside <meta>."
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "f8cd0275-16b3-4700-882a-51c700a2d3cc",
+    "url": "https://www.atherenergy.com/rizta",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "19931a1b-e312-427f-aafc-c1b657999e12",
+    "url": "https://www.atherenergy.com/rizta",
+    "category": "Visual Bug",
+    "severity": "Medium",
+    "type": "broken-image",
+    "message": "Broken image (HTTP 403): https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2FDesk-multi-language-dashboard.webp&w=1920&q=75",
+    "viewport": "desktop",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2FDesk-multi-language-dashboard.webp&w=1920&q=75",
+      "selector": "img:nth-of-type(30)",
+      "alt": "",
+      "naturalWidth": 0,
+      "statusCode": 403
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "7ef70bde-2f27-4b36-9bdc-1a07e717f3d9",
+    "url": "https://www.atherenergy.com/rizta",
+    "category": "Copy Issue",
+    "severity": "Low",
+    "type": "spelling",
+    "message": "Possible spelling issue: \"learnt\"",
+    "viewport": "desktop",
+    "evidence": {
+      "word": "learnt"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "b2ff0807-dfe1-478a-8a81-5c92ddf4325a",
+    "url": "https://www.atherenergy.com/rizta",
+    "category": "Copy Issue",
+    "severity": "Low",
+    "type": "spelling",
+    "message": "Possible spelling issue: \"colour\"",
+    "viewport": "desktop",
+    "evidence": {
+      "word": "colour"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "d117d9db-f321-4277-a3c7-1c3ec0b831bc",
+    "url": "https://www.atherenergy.com/rizta",
+    "category": "Copy Issue",
+    "severity": "Low",
+    "type": "spelling",
+    "message": "Possible spelling issue: \"litre\"",
+    "viewport": "desktop",
+    "evidence": {
+      "word": "litre"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "6da9423c-3e59-46cd-88d5-586ea25a13f0",
+    "url": "https://www.atherenergy.com/rizta",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2FStorage-Space-v1.webp&w=1200&q=75",
+    "viewport": "mobile",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2FStorage-Space-v1.webp&w=1200&q=75",
+      "statusCode": 403,
+      "resourceType": "image",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "e819944e-19b5-414c-8ebe-1064bf692f8b",
+    "url": "https://www.atherenergy.com/rizta",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2FMob-10-year-battery-warranty.webp&w=1200&q=75",
+    "viewport": "mobile",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2FMob-10-year-battery-warranty.webp&w=1200&q=75",
+      "statusCode": 403,
+      "resourceType": "image",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "b6ff7028-2b82-4f1b-81d5-2585b1df23f3",
+    "url": "https://www.atherenergy.com/rizta",
+    "category": "Broken Link",
+    "severity": "Medium",
+    "type": "broken-link",
+    "message": "Broken resource 403: https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2FStorage-Space-v1-mob.webp&w=1200&q=75",
+    "viewport": "mobile",
+    "evidence": {
+      "resourceUrl": "https://www.atherenergy.com/_next/image?url=https%3A%2F%2Fmedia.atherenergy.com%2FStorage-Space-v1-mob.webp&w=1200&q=75",
+      "statusCode": 403,
+      "resourceType": "image",
+      "fromRedirect": false
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "181671a6-3ec7-4cbe-b9b9-9a050e3ccd16",
+    "url": "https://www.atherenergy.com/testride",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "89719888-bd90-4fce-965c-574a9262a154",
+    "url": "https://www.atherenergy.com/cookie-notice",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "3ac04e78-c65c-408f-a588-608231d5f118",
+    "url": "https://www.atherenergy.com/locate-ather-dealer-showroom",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "27038227-0e27-4aa2-83e8-b27f065bc343",
+    "url": "https://www.atherenergy.com/locate-ather-dealer-showroom",
+    "category": "Copy Issue",
+    "severity": "Low",
+    "type": "spelling",
+    "message": "Possible spelling issue: \"dbcc\"",
+    "viewport": "desktop",
+    "evidence": {
+      "word": "dbcc"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  },
+  {
+    "id": "a6dd76fa-813d-4e54-93ed-9e9ac203083a",
+    "url": "https://www.atherenergy.com/testride/konarc",
+    "category": "Server Error",
+    "severity": "Medium",
+    "type": "console-error",
+    "message": "Console error: Failed to load resource: the server responded with a status of 403 ()",
+    "viewport": "both",
+    "evidence": {
+      "error": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    "createdAt": "2027-01-01T07:30:04.859Z"
+  }
+]
